@@ -9,7 +9,7 @@ function App() {
   const searchBooks = async () => {
     if (!query.trim()) return;
     setLoading(true);
-
+ 
     try {
       const res = await axios.get(
         `https://openlibrary.org/search.json?title=${query}`
@@ -28,7 +28,7 @@ function App() {
 
   return (
     <div style={{ padding: "20px", fontFamily: "Arial, sans-serif" }}>
-      <h1 style={{ textAlign: "center" }}>📚 Book Finder</h1>
+      <h1 style={{ textAlign: "center" }}>📚  Book Finder</h1>
 
       <div style={{ textAlign: "center", marginBottom: "20px" }}>
         <input
